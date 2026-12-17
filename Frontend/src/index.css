@@ -1,0 +1,19 @@
+body {
+    color: #ececec;
+    font-family: Roboto, "Open Sans", "Helvetica Neue", sans-serif;
+    margin: 0;
+}
+
+button,
+input {
+    color: inherit;
+    font: inherit;
+}
+
+button:enabled {
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.55;
+}
